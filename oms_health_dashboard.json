@@ -1,0 +1,7 @@
+{
+  "title": "OMS Health",
+  "panels": [
+    {"type": "stat", "title": "Orders/min", "thresholds": {"green": 100, "red": 10}},
+    {"type": "graph", "title": "API Latency"}
+  ]
+}
