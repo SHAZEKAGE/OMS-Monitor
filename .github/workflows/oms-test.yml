@@ -1,0 +1,13 @@
+name: Test OMS Dashboard
+
+on: [push, pull_request]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Validate JSON
+      run: |
+        jq . oms_health_dashboard.json
+        echo "OMS dashboard valid!"
